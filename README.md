@@ -17,7 +17,7 @@
 [![Razorpay](https://img.shields.io/badge/Razorpay-0C7C59?logo=razorpay&logoColor=white)](https://razorpay.com/)
 
 
-[Live Demo](#) • [Report Bug](#) • [Request Feature](#)
+[Live Demo](https://edemy-1.onrender.com/) • [Report Bug](https://github.com/rishabhraj-07/Edemy/issues/new?labels=bug&template=bug_report.md) • [Request Feature](https://github.com/rishabhraj-07/Edemy/issues/new?labels=enhancement&template=feature_request.md)
 
 </div>
 
@@ -92,16 +92,20 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind" />
 <br>Tailwind CSS
 </td>
+<td align="center" width="20%>
+<img src="https://raw.githubusercontent.com/shadcn/ui/main/apps/www/public/favicon.svg" width="48" height="48" alt="shadcn/ui" />
+<br/>shadcn/ui
+</td>
 <td align="center" width="20%">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="48" height="48" alt="Firebase" />
 <br>Firebase
 </td>
 <td align="center" width="20%">
-<img src="https://res.cloudinary.com/cloudinary-marketing/image/upload/w_100,h_100/creative_staging/cloudinary_internal/Website/Brand%20Updates/Cloudinary-icon.png" width="48" height="48" alt="Cloudinary" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Cloudinary_logo.svg" width="48" height="48" alt="Cloudinary" />
 <br>Cloudinary
 </td>
 <td align="center" width="20%">
-<img src="https://dashboard.razorpay.com/img/logo.svg" width="48" height="48" alt="Razorpay" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Razorpay_logo.svg" width="48" height="48" alt="Razorpay" />
 <br>Razorpay
 </td>
 <td align="center" width="20%">
@@ -252,7 +256,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 **Rishabh Raj**
 
 - GitHub: [@rishabhraj-07](https://github.com/rishabhraj-07)
-- LinkedIn: [Your LinkedIn](#)
+- LinkedIn: [Your LinkedIn](www.linkedin.com/in/rishabh-raj-90ab25287)
 - Portfolio: [Your Portfolio](#)
 
 ---
