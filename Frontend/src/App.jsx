@@ -4,7 +4,7 @@ import { useSelector } from "react-redux";
 import Home from "./pages/Home";
 import Signup from "./pages/Signup";
 import Login from "./pages/Login";
-export const serverURL = "http://localhost:5000";
+export const serverURL = "https://edemy-30n6.onrender.com";
 import getUser from "./customHooks/getUser";
 import getCreatorCourses from "./customHooks/getCreatorCourses";
 import { Toaster } from "react-hot-toast";
