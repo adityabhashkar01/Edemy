@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import {
   Card,
   CardContent,
@@ -6,6 +6,15 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import {
+  Pagination,
+  PaginationContent,
+  PaginationItem,
+  PaginationLink,
+  PaginationNext,
+  PaginationPrevious,
+} from "@/components/ui/pagination";
+
 import { Checkbox } from "@/components/ui/checkbox";
 import { Label } from "@/components/ui/label";
 import Navbar from "@/components/Navbar";
@@ -18,9 +27,21 @@ export default function AllCourses() {
   const [selectedCategories, setSelectedCategories] = useState([]);
   const [selectedLevels, setSelectedLevels] = useState([]);
   const [showFilters, setShowFilters] = useState(false);
+  const [currentPage, setCurrentPage] = useState(1);
+  const coursesPerPage = 6;
 
   const { courseData } = useSelector((state) => state.course);
   const navigate = useNavigate();
+
+  //Reset to first page when filters change
+  useEffect(() => {
+    setCurrentPage(1);
+  }, [selectedCategories, selectedLevels]);
+
+  // Scroll to top when page changes
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, [currentPage]);
 
   // Handle category checkbox change
   const handleCategoryChange = (category) => {
@@ -44,6 +65,7 @@ export default function AllCourses() {
     setSelectedLevels([]);
   };
 
+  // Filter courses based on selected categories and levels
   const filteredCourses = courseData?.filter((course) => {
     const categoryMatch =
       selectedCategories.length === 0 ||
@@ -52,6 +74,14 @@ export default function AllCourses() {
       selectedLevels.length === 0 || selectedLevels.includes(course.level);
     return categoryMatch && levelMatch;
   });
+
+  //Paginate filtered courses
+  const totalPages = Math.ceil(filteredCourses?.length / coursesPerPage);
+  const startIndex = (currentPage - 1) * coursesPerPage;
+  const paginatedCourses = filteredCourses?.slice(
+    startIndex,
+    startIndex + coursesPerPage
+  );
 
   const FilterSidebar = () => (
     <Card className="lg:sticky lg:top-6">
@@ -202,12 +232,12 @@ export default function AllCourses() {
             {/* Course Grid */}
             <main className="flex-1 min-h-[70vh]">
               <div className="mb-4 text-sm text-gray-600">
-                Showing {filteredCourses?.length} of {courseData?.length}
+                Showing {paginatedCourses?.length} of {filteredCourses?.length}
                 courses
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-                {filteredCourses?.map((course, idx) => (
+                {paginatedCourses?.map((course, idx) => (
                   <Card
                     key={idx}
                     className="hover:shadow-lg transition-shadow cursor-pointer overflow-hidden border-2 border-gray-200"
@@ -247,6 +277,50 @@ export default function AllCourses() {
                 ))}
               </div>
 
+              {/* Pagination */}
+              {totalPages > 1 && (
+                <div className="mt-8 flex justify-center">
+                  <Pagination>
+                    <PaginationContent>
+                      {/* Previous */}
+                      <PaginationItem>
+                        <PaginationPrevious
+                          onClick={() =>
+                            setCurrentPage((prev) => Math.max(prev - 1, 1))
+                          }
+                          disabled={currentPage === 1}
+                        />
+                      </PaginationItem>
+
+                      {/* Page Numbers */}
+                      {[...Array(totalPages)].map((_, i) => (
+                        <PaginationItem key={i}>
+                          <PaginationLink
+                            isActive={currentPage === i + 1}
+                            onClick={() => setCurrentPage(i + 1)}
+                          >
+                            {i + 1}
+                          </PaginationLink>
+                        </PaginationItem>
+                      ))}
+
+                      {/* Next */}
+                      <PaginationItem>
+                        <PaginationNext
+                          onClick={() =>
+                            setCurrentPage((prev) =>
+                              Math.min(prev + 1, totalPages)
+                            )
+                          }
+                          disabled={currentPage === totalPages}
+                        />
+                      </PaginationItem>
+                    </PaginationContent>
+                  </Pagination>
+                </div>
+              )}
+
+              {/*Empty State*/}
               {filteredCourses?.length === 0 && (
                 <div className="flex items-center justify-center min-h-[80vh]">
                   <div className="text-center">
