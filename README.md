@@ -92,10 +92,6 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind" />
 <br>Tailwind CSS
 </td>
-<td align="center" width="20%>
-<img src="https://raw.githubusercontent.com/shadcn/ui/main/apps/www/public/favicon.svg" width="48" height="48" alt="shadcn/ui" />
-<br/>shadcn/ui
-</td>
 <td align="center" width="20%">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="48" height="48" alt="Firebase" />
 <br>Firebase
