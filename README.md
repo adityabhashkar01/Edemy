@@ -14,7 +14,7 @@
 [![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?logo=cloudinary&logoColor=white)](https://cloudinary.com/)
-[![Razorpay](https://img.shields.io/badge/Razorpay-0C7C59?style=for-the-badge&logo=razorpay&logoColor=white" alt="Razorpay)](https://razorpay.com/)
+[![Razorpay](https://cdn.razorpay.com/logo.svg)](https://razorpay.com/)
 
 
 [Live Demo](#) • [Report Bug](#) • [Request Feature](#)
