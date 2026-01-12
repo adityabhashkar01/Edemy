@@ -1,43 +1,274 @@
-# Edemy 🌟  
-**AI-Powered Learning Management System Using MERN Stack**
+# 🎓 Edemy
 
-Edemy is a modern, full-stack Learning Management System (LMS) with AI integration. It allows students to learn, track progress, and download certificates, while educators can manage courses and lectures efficiently. Built with the MERN stack, Tailwind CSS, shadcn/ui components, and Redux for state management, Edemy combines smooth UX with AI-powered search and role-based access control.
+<div align="center">
 
----
+### AI-Powered Learning Management System
 
-## 🚀 Features
+*Empowering education through intelligent technology*
 
-### 🧑‍🎓 Student
-- Track course progress 🔹  
-- Download certificate after course completion 🎓  
-- Google login via Firebase 🔹  
-- Forgot password functionality  
-- Browse courses with AI-integrated search or simple search 🔹  
-- Filter courses & pagination support  
-- Secure payments via Razorpay 💳  
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)](https://expressjs.com/)
+[![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)](https://reactjs.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Redux](https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white)](https://redux.js.org/)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/)
+[![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?logo=cloudinary&logoColor=white)](https://cloudinary.com/)
+[![Razorpay](https://img.shields.io/badge/Razorpay-0C7C59?logo=razorpay&logoColor=white)](https://razorpay.com/)
 
-### 👩‍🏫 Educator / Admin
-- Create, edit, and delete courses & lectures 📝  
-- Upload lecture content (video, PDFs, etc.) via Cloudinary ☁️  
-- Control course publishing status  
-- Manage enrolled students & track their progress  
+[Live Demo](#) • [Report Bug](#) • [Request Feature](#)
 
-### ⚙️ Tech Highlights
-- **AI Integration:** Google Gemini for AI-powered search  
-- **State Management:** Redux for global state  
-- **Role-Based Auth:** Students vs Educators  
-- **Responsive Design:** Tailwind CSS + shadcn/ui  
-- **Filters & Pagination:** Smooth navigation for large course lists  
+</div>
 
 ---
 
-## 🧱 Tech Stack
+## 🌟 Overview
 
-| Frontend | Backend | Database | Auth | Payments | AI | Styling | Storage | State |
-|----------|---------|----------|------|----------|----|--------|--------|-------|
-| ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white) + ![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=white) | ![Razorpay](https://img.shields.io/badge/Razorpay-0C7C59?logo=razorpay&logoColor=white) | Google Gemini | ![Tailwind](https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwind-css&logoColor=white) + shadcn/ui | ![Cloudinary](https://img.shields.io/badge/Cloudinary-DA77F2?logo=cloudinary&logoColor=white) | Redux |
+**Edemy** is a next-generation Learning Management System that revolutionizes online education with AI-powered features. Built on the MERN stack, it provides a seamless experience for both students and educators with intelligent search capabilities, secure payment processing, and comprehensive course management.
+
+## ✨ Key Features
+
+### 👨‍🎓 For Students
+
+- 🎯 **Progress Tracking** - Real-time monitoring of course completion status
+- 🏆 **Certificate Generation** - Automatic certificate download upon course completion
+- 🔍 **Dual Search System** 
+  - AI-powered search using Google Gemini for intelligent recommendations
+  - Traditional keyword-based search with advanced filters
+- 💳 **Secure Payments** - Integrated Razorpay payment gateway
+- 🔐 **Google Authentication** - One-click login via Firebase
+- 🔑 **Password Recovery** - Complete forgot password workflow
+- 📱 **Responsive Design** - Optimized experience across all devices
+- 🎨 **Modern UI** - Built with Tailwind CSS and shadcn/ui components
+
+### 👩‍🏫 For Educators
+
+- 📚 **Course Management** - Create, edit, and delete courses with ease
+- 🎬 **Lecture Controls** - Upload, edit, and organize lecture content
+- ☁️ **Media Storage** - Cloudinary integration for video and document hosting
+- 🎛️ **Publishing Control** - Full control over course publication status
+- 📊 **Student Analytics** - Track student enrollment and progress
+- ✏️ **Content Editing** - Real-time updates to course materials
+
+### 🔧 Technical Highlights
+
+- 🤖 **AI Integration** - Google Gemini API for intelligent course recommendations
+- 🗃️ **State Management** - Redux for predictable state container
+- 🔐 **Role-Based Access** - Separate dashboards and permissions for students and educators
+- 📄 **Pagination** - Efficient data loading for large course catalogs
+- 🎯 **Advanced Filtering** - Category, price, and difficulty-based filters
+- 🔒 **Secure Authentication** - JWT-based auth with Firebase integration
 
 ---
 
-## 📁 Project Structure
+## 🛠️ Tech Stack
 
+<table>
+<tr>
+<td align="center" width="20%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React" />
+<br>React
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" />
+<br>Node.js
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="48" height="48" alt="Express" />
+<br>Express.js
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB" />
+<br>MongoDB
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="48" height="48" alt="Redux" />
+<br>Redux
+</td>
+</tr>
+<tr>
+<td align="center" width="20%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind" />
+<br>Tailwind CSS
+</td>
+<td align="center" width="20%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="48" height="48" alt="Firebase" />
+<br>Firebase
+</td>
+<td align="center" width="20%">
+<img src="https://res.cloudinary.com/cloudinary-marketing/image/upload/w_100,h_100/creative_staging/cloudinary_internal/Website/Brand%20Updates/Cloudinary-icon.png" width="48" height="48" alt="Cloudinary" />
+<br>Cloudinary
+</td>
+<td align="center" width="20%">
+<img src="https://dashboard.razorpay.com/img/logo.svg" width="48" height="48" alt="Razorpay" />
+<br>Razorpay
+</td>
+<td align="center" width="20%">
+<img src="https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg" width="48" height="48" alt="Gemini" />
+<br>Google Gemini
+</td>
+</tr>
+</table>
+
+---
+
+## 📂 Project Structure
+
+```
+Edemy/
+├── Backend/
+│   ├── controllers/      # Request handlers
+│   ├── models/          # Database schemas
+│   ├── routes/          # API routes
+│   ├── middleware/      # Auth & validation
+│   └── config/          # Configuration files
+│
+└── Frontend/
+    ├── src/
+    │   ├── components/  # Reusable UI components
+    │   ├── pages/       # Page components
+    │   ├── redux/       # Redux store & slices
+    │   ├── services/    # API calls
+    │   └── utils/       # Helper functions
+    └── public/
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v16 or higher)
+- MongoDB
+- npm or yarn
+- Firebase account
+- Razorpay account
+- Cloudinary account
+- Google Gemini API key
+
+### Installation
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/rishabhraj-07/Edemy.git
+cd Edemy
+```
+
+2. **Backend Setup**
+```bash
+cd Backend
+npm install
+```
+
+Create `.env` file:
+```env
+PORT=5000
+MONGO_URI=your_mongodb_uri
+JWT_SECRET=your_jwt_secret
+FIREBASE_CONFIG=your_firebase_config
+RAZORPAY_KEY_ID=your_razorpay_key
+RAZORPAY_KEY_SECRET=your_razorpay_secret
+CLOUDINARY_CLOUD_NAME=your_cloudinary_name
+CLOUDINARY_API_KEY=your_cloudinary_key
+CLOUDINARY_API_SECRET=your_cloudinary_secret
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Start backend:
+```bash
+npm start
+```
+
+3. **Frontend Setup**
+```bash
+cd Frontend
+npm install
+```
+
+Create `.env` file:
+```env
+VITE_API_URL=http://localhost:5000
+VITE_FIREBASE_CONFIG=your_firebase_config
+VITE_RAZORPAY_KEY=your_razorpay_key
+```
+
+Start frontend:
+```bash
+npm run dev
+```
+
+---
+
+## 🎯 Key Functionalities
+
+### Authentication System
+- JWT-based authentication with secure token management
+- Google OAuth integration via Firebase
+- Role-based access control (Student/Educator)
+- Password reset with email verification
+
+### Payment Integration
+- Seamless Razorpay checkout experience
+- Secure payment verification
+- Automatic enrollment upon successful payment
+- Transaction history tracking
+
+### Course Management
+- Rich text editor for course descriptions
+- Multi-lecture support with video uploads
+- Draft and publish workflow
+- Course categories and tagging
+
+### AI-Powered Search
+- Natural language search queries
+- Personalized course recommendations
+- Context-aware results using Google Gemini
+- Fallback to traditional search
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+---
+
+## 📝 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+---
+
+## 👨‍💻 Author
+
+**Rishabh Raj**
+
+- GitHub: [@rishabhraj-07](https://github.com/rishabhraj-07)
+- LinkedIn: [Your LinkedIn](#)
+- Portfolio: [Your Portfolio](#)
+
+---
+
+## 🙏 Acknowledgments
+
+- Google Gemini for AI capabilities
+- shadcn/ui for beautiful components
+- Razorpay for payment infrastructure
+- Cloudinary for media management
+
+---
+
+<div align="center">
+
+### ⭐ Star this repo if you find it helpful!
+
+Made with ❤️ by Rishabh Raj
+
+</div>
