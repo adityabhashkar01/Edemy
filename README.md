@@ -102,7 +102,6 @@
 <img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="48" />
 <br/>React Router
 </td>
-<td colspan="4"></td>
 </tr>
 </table>
 
@@ -136,7 +135,6 @@
 <img src="https://cdn.simpleicons.org/okta/ffffff" width="48" />
 <br/>RBAC
 </td>
-<td colspan="4"></td>
 </tr>
 </table>
 
@@ -162,7 +160,6 @@
 <img src="https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg" width="48" />
 <br/>Google Gemini AI
 </td>
-<td></td>
 </tr>
 </table>
 
