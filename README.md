@@ -98,9 +98,6 @@
 <img src="https://cdn.simpleicons.org/axios/5A29E4" width="48" />
 <br/>Axios
 </td>
-</tr>
-
-<tr>
 <td align="center" width="20%">
 <img src="https://cdn.simpleicons.org/reactrouter/CA4245" width="48" />
 <br/>React Router
@@ -135,9 +132,6 @@
 <img src="https://cdn.simpleicons.org/jsonwebtokens/ffffff" width="48" />
 <br/>JWT
 </td>
-</tr>
-
-<tr>
 <td align="center" width="20%">
 <img src="https://cdn.simpleicons.org/okta/ffffff" width="48" />
 <br/>RBAC
