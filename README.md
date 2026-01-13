@@ -108,6 +108,8 @@
 <img src="https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg" width="48" height="48" alt="Gemini" />
 <br>Google Gemini
 </td>
+</tr>
+  <tr>
 <td align="center" width="20%">
 <img src="https://cdn.simpleicons.org/jsonwebtokens/000000" width="48" height="48" alt="JWT" />
 <br>JWT
@@ -123,6 +125,9 @@
 <td align="center" width="20%">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" />
 <br>Git
+</td>
+<td align="center" width="20%">
+<!-- empty cell to keep layout balanced -->
 </td>
 </tr>
 </table>
