@@ -62,75 +62,13 @@
 
 ---
 
-## 🛠️ Tech Stack
+### 🔐 Security
 
-<table>
-<tr>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React" />
-<br>React
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" />
-<br>Node.js
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="48" height="48" alt="Express" />
-<br>Express.js
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB" />
-<br>MongoDB
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="48" height="48" alt="Redux" />
-<br>Redux
-</td>
-</tr>
-<tr>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind" />
-<br>Tailwind CSS
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="48" height="48" alt="Firebase" />
-<br>Firebase
-</td>
-<td align="center" width="20%">
-<img src="https://upload.wikimedia.org/wikipedia/commons/b/b2/Cloudinary_logo.svg" width="48" height="48" alt="Cloudinary" />
-<br>Cloudinary
-</td>
-<td align="center" width="20%">
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Razorpay_logo.svg" width="48" height="48" alt="Razorpay" />
-<br>Razorpay
-</td>
-<td align="center" width="20%">
-<img src="https://www.gstatic.com/lamda/images/gemini_sparkle_v002_d4735304ff6292a690345.svg" width="48" height="48" alt="Gemini" />
-<br>Google Gemini
-</td>
-</tr>
-  <tr>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/jsonwebtokens/000000" width="48" height="48" alt="JWT" />
-<br>JWT
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/shadcnui/000000" width="48" height="48" alt="shadcn/ui" />
-<br>shadcn/ui
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.simpleicons.org/render/000000" width="48" height="48" alt="Render" />
-<br>Render
-</td>
-<td align="center" width="20%">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" />
-<br>Git
-</td>
-<td align="center" width="20%">
-<!-- empty cell to keep layout balanced -->
-</td>
-</tr>
-</table>
+- 🔒 Password hashing & validation  
+- 🛡️ JWT-based authentication  
+- 🚧 Protected routes & middleware-based access control  
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -262,15 +200,6 @@
 </td>
 </tr>
 </table>
-
----
-
-### 🔐 Security
-
-- 🔒 Password hashing & validation  
-- 🛡️ JWT-based authentication  
-- 🚧 Protected routes & middleware-based access control  
-
 
 ---
 
