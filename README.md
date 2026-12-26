@@ -330,11 +330,10 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👨‍💻 Author
 
-**Rishabh Raj**
+**Aditya Bhashkar**
 
-- GitHub: [@rishabhraj-07](https://github.com/rishabhraj-07)
-- LinkedIn: [Your LinkedIn](www.linkedin.com/in/rishabh-raj-90ab25287)
-- Portfolio: [Your Portfolio](#)
+- GitHub: []()
+- LinkedIn: [Your LinkedIn]()
 
 ---
 
@@ -351,6 +350,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ### ⭐ Star this repo if you find it helpful!
 
-Made with ❤️ by Rishabh Raj
+Made with ❤️ by Aditya Bhashkar
 
 </div>
